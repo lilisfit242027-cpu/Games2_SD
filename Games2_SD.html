@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Misi Komet Biru</title>
+<style>
+body{margin:0;background:#0b1226;color:#14213d;font:bold 18px 'Trebuchet MS',sans-serif;text-align:center;transition:background .6s}
+main{max-width:760px;margin:auto;padding:12px}h1{color:#ffd45c;margin:4px}.p{color:#fff}
+svg{display:block;width:100%;border-radius:18px 18px 0 0}
+#box{background:#f4f8ff;border-radius:0 0 18px 18px;padding:10px 16px 16px;min-height:200px}
+button,input{font:inherit;border:0;border-radius:12px;padding:10px 20px;margin:5px}
+button{background:#f97316;color:#fff;cursor:pointer}input[type=text]{width:120px;border:3px solid #14213d;text-align:center}
+.leg{transform-box:fill-box;transform-origin:top}.walk .leg{animation:k .35s ease-in-out infinite alternate}.walk .leg+.leg{animation-delay:-.35s}
+@keyframes k{from{transform:rotate(25deg)}to{transform:rotate(-25deg)}}
+.f{animation:f 1.3s ease-in-out infinite alternate}@keyframes f{to{transform:translateY(-12px)}}
+.kedip{animation:b 1s infinite alternate}@keyframes b{from{opacity:0}to{opacity:.32}}
+#isi{transition:2s}
+</style></head><body><main>
+<h1>Misi Komet Biru</h1><div class="p" id="top"></div>
+<label class="p">Volume <input id="vol" type="range" min="0" max="10" value="6"></label>
+<svg viewBox="0 0 640 320" role="img" aria-label="Stasiun luar angkasa">
+<defs><radialGradient id="baju" cx=".35" cy=".3" r=".8"><stop stop-color="#fff"/><stop offset="1" stop-color="#a9b8d0"/></radialGradient><radialGradient id="kulit" cx=".35" cy=".3" r=".8"><stop stop-color="#ffdcb5"/><stop offset="1" stop-color="#dd9766"/></radialGradient><radialGradient id="kuning" cx=".35" cy=".3" r=".8"><stop stop-color="#fff3a0"/><stop offset="1" stop-color="#e8a400"/></radialGradient><radialGradient id="bumi" cx=".35" cy=".3" r=".8"><stop stop-color="#8fe0ff"/><stop offset="1" stop-color="#0b4f9c"/></radialGradient><radialGradient id="oren" cx=".35" cy=".3" r=".8"><stop stop-color="#ffc277"/><stop offset="1" stop-color="#d96b12"/></radialGradient><filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="3" dy="5" stdDeviation="3" flood-opacity=".4"/></filter></defs>
+<g id="latar"></g>
+<g id="hero"><g id="badan"><g filter="url(#sh)"><ellipse cx="2" cy="290" rx="36" ry="6" opacity=".3"/>
+<g class="leg"><rect x="-17" y="248" width="15" height="34" rx="7" fill="url(#baju)"/><rect x="-19" y="274" width="20" height="14" rx="6" fill="#e8611a"/></g><g class="leg"><rect x="3" y="248" width="15" height="34" rx="7" fill="url(#baju)"/><rect x="2" y="274" width="20" height="14" rx="6" fill="#e8611a"/></g>
+<rect x="-38" y="206" width="22" height="44" rx="9" fill="#7c8aa3"/><path d="M-32 214h9m-9 8h9" stroke="#4ff5ff" stroke-width="3"/><path d="M-22 214q-16 14-10 34" stroke="url(#baju)" stroke-width="13" fill="none" stroke-linecap="round"/>
+<rect x="-25" y="202" width="50" height="56" rx="20" fill="url(#baju)"/><path d="M-25 242h50v8h-50zM-17 204l17 14 17-14" fill="url(#oren)"/><rect x="-10" y="220" width="20" height="15" rx="4" fill="#14213d"/><circle cx="-4" cy="227" r="3" fill="#ff5d5d"/><circle cx="5" cy="227" r="3" fill="#4dffb0"/>
+<circle cy="178" r="36" fill="url(#baju)"/><circle cx="4" cy="180" r="28" fill="#1d3766"/><circle cx="5" cy="183" r="23" fill="url(#kulit)"/><path d="M-17 178q2-24 24-20q18 2 20 17q-18 2-25-11q-5 12-19 14z" fill="#4a2a18"/>
+<ellipse cx="0" cy="183" rx="5" ry="6" fill="#fff"/><ellipse cx="15" cy="183" rx="5" ry="6" fill="#fff"/><circle cx="1" cy="184" r="3.5"/><circle cx="16" cy="184" r="3.5"/><circle cx="2" cy="182" r="1.3" fill="#fff"/><circle cx="17" cy="182" r="1.3" fill="#fff"/><circle cx="-8" cy="193" r="4" fill="#f08f80" opacity=".7"/><path d="M2 195q7 8 14 0z" fill="#8a2a22"/>
+<path d="M-18 166q14-18 36-8" stroke="#fff" stroke-width="5" fill="none" opacity=".6" stroke-linecap="round"/><path d="M14 220q14 14 26 8" stroke="url(#baju)" stroke-width="13" fill="none" stroke-linecap="round"/><circle cx="42" cy="227" r="8" fill="#e8611a"/><rect x="25" y="216" width="13" height="12" rx="3" fill="#22d3ee"/></g></g></g>
+<g transform="translate(75 100)"><g class="f"><g id="bibo"><ellipse cy="38" rx="14" ry="5" fill="#4ff5ff" opacity=".6"/><circle cx="-33" cy="2" r="9" fill="url(#oren)"/><circle cx="33" cy="2" r="9" fill="url(#oren)"/><circle r="31" fill="url(#kuning)" filter="url(#sh)"/><ellipse cx="-12" cy="-21" rx="9" ry="5" fill="#fff" opacity=".7"/><path d="M0-30v-12" stroke="#b98a00" stroke-width="4"/><circle cy="-44" r="5" fill="#f97316"/><rect x="-22" y="-13" width="44" height="28" rx="12" fill="#14213d"/><text id="muka" y="7" text-anchor="middle" font-size="17" fill="#4ff5ff">^_^</text></g></g></g>
+<rect id="alarm" width="640" height="320" fill="#ff8a00" pointer-events="none"/>
+</svg>
+<div id="box"><p id="story"></p><div id="act"></div><p id="fb" aria-live="polite"></p></div>
+</main>
+<script>
+const $=i=>document.getElementById(i),tidur=ms=>new Promise(r=>setTimeout(r,ms));
+const T=(x,y=0,r=0)=>({transform:`translate(${x}px,${y}px) rotate(${r}deg)`});
+const gerak=(e,k,ms,o={})=>e.animate(k,{duration:ms,fill:'forwards',easing:'ease-in-out',...o}).finished;
+let x=0,i=0,salah=0,bintang=0,ac,out,n=0,tik=0,mood='tenang';
+function nada(f,d,v,t='triangle',w=0){if(!ac)return;const o=ac.createOscillator(),g=ac.createGain(),m=ac.currentTime+w;o.type=t;o.frequency.value=f;g.gain.setValueAtTime(v,m);g.gain.exponentialRampToValueAtTime(.001,m+d);o.connect(g).connect(out);o.start(m);o.stop(m+d)}
+const M={tenang:[5,[392,494,587,494],'sine'],tegang:[2,[110,117,110,131],'sawtooth'],pikir:[6,[440,523,659,523],'sine'],menang:[2,[523,659,784,1047,880,784],'square']};
+function musik(){if(ac)return ac.resume();ac=new(window.AudioContext||window.webkitAudioContext)();out=ac.createGain();out.gain.value=$('vol').value;const c=ac.createDynamicsCompressor();out.connect(c).connect(ac.destination);
+setInterval(()=>{const [s,l,t]=M[mood];if(tik++%s)return;nada(l[n++%l.length],.5,t==='sine'?.2:.09,t)},120)}
+$('vol').oninput=()=>{musik();out.gain.value=$('vol').value};
+const bunyi=a=>a.forEach((f,k)=>nada(f,.3,.18,'triangle',k*.12));
+const bintangLatar=()=>Array.from({length:30},(_,k)=>`<circle cx="${k*97%640}" cy="${k*53%220}" r="${1+k%3*.6}" fill="#fff"/>`).join('');
+const ulang=(n,f)=>Array.from({length:n},(_,k)=>f(k)).join('');
+const ruang=(d,a,isi)=>`<rect width="640" height="320" fill="${d}"/>${ulang(6,k=>`<rect x="${64+k*86}" y="46" width="80" height="208" rx="10" fill="#fff" opacity=".05" stroke="${a}" stroke-opacity=".35"/>`)}<path d="M0 0H640L580 40H60Z" fill="#000" opacity=".3"/>${ulang(3,k=>`<rect x="${130+k*160}" y="14" width="80" height="12" rx="6" fill="#eaf6ff"/><path d="M${130+k*160} 26l-30 230h140l-30-230z" fill="#fff" opacity=".05"/>`)}<path d="M0 0L60 40V260L0 320ZM640 0L580 40V260L640 320Z" fill="#000" opacity=".28" stroke="${a}" stroke-width="4"/><path d="M0 320L60 254H580L640 320Z" fill="#7f90b0"/><path d="M60 254H580M40 276H600M20 298H620${ulang(9,k=>`M${80+k*60} 254L${k*80} 320`)}" stroke="#55627d" stroke-width="2" fill="none"/><path d="M60 250H580" stroke="${a}" stroke-width="6"/>`+jendela(120,105,38)+`<g filter="url(#sh)">${isi}</g>`;
+const jendela=(cx,cy,r)=>`<circle cx="${cx}" cy="${cy}" r="${r}" fill="#050b1f" stroke="#dbe7f5" stroke-width="9"/><circle cx="${cx+r*.3}" cy="${cy+r*.35}" r="${r*.45}" fill="url(#bumi)"/><path d="M${cx-r*.6} ${cy-r*.3}h2m30-20h2m10 45h2" stroke="#fff" stroke-width="4"/>`;
+const teks=(t,a,b,s=22,w='#fff')=>`<text x="${a}" y="${b}" fill="${w}" font-size="${s}" text-anchor="middle">${t}</text>`;
+const kokpit=`<rect width="640" height="320" fill="#d5e2f3"/><rect x="60" y="30" width="520" height="170" rx="60" fill="#06102a"/><g transform="translate(60 20) scale(.8)">${bintangLatar()}</g><circle cx="470" cy="150" r="45" fill="url(#bumi)"/><path d="M445 135q15-15 30-3t-5 22q-20 5-25-19z" fill="#4fbf6b"/><path id="komet" d="M560 50l60-30" stroke="#ffb45c" stroke-width="7" stroke-linecap="round"/><path d="M60 115q0-85 60-85h400q60 0 60 85q0 85-60 85H120q-60 0-60-85M233 30v170M407 30v170" fill="none" stroke="#8fa3c4" stroke-width="8"/><path d="M0 262h640v58H0z" fill="#6b7c99"/><path d="M150 232h340l35 40H115z" fill="#41506e"/>${ulang(14,k=>`<circle cx="${175+k*22}" cy="${250+k%2*9}" r="6" fill="${['#ff5d5d','#ffd21f','#4dffb0'][k%3]}"/>`)}`;
+const S=[
+{n:'Ruang Pintu Udara',bg:'#1e293b',j:'28',
+art:ruang('#33415c','#60a5fa',`<rect x="370" y="60" width="180" height="210" fill="#0b1226"/><g id="obj"><rect x="370" y="60" width="180" height="210" rx="8" fill="#b6c2d6"/><path d="M460 60v210" stroke="#64748b" stroke-width="6"/>${teks('ZONA 1',460,110,28,'#14213d')}</g><rect x="240" y="120" width="105" height="55" rx="6" fill="#111"/>${teks('12 16 20 24',292,153,18,'#ff5d5d')}<path d="M292 175q-30 40 10 90" stroke="#f97316" fill="none" stroke-width="4"/>`),
+who:'Bibo',cer:["Lihat, Kapten! Pintu masuk stasiun macet.", "Di layar ada deretan angka. Itu kunci pintunya!"],c:'12, 16, 20, 24, ... Angka berikutnya berapa?',h:'Cek selisih angkanya. Bertambah berapa?',ok:'KLIK! Wusss, pintu terbuka!',
+buka:()=>gerak($('obj'),[T(0),T(0,-215)],1200)},
+{n:'Ruang Energi Surya',bg:'#3b2f1c',j:'37',
+art:ruang('#6b5328','#f59e0b',`<circle cx="120" cy="105" r="22" fill="#ffe27a"/>`+[35,28,0].map((v,k)=>`<rect x="${230+k*120}" y="70" width="90" height="140" rx="8" fill="#14213d"/><rect ${k==2?'id="obj"':''} x="${238+k*120}" y="${200-v*2.4}" width="74" height="${v*2.4}" fill="#f59e0b"/>${teks('ABC'[k]+': '+(v||'?'),275+k*120,235)}`).join('')),
+who:'Bibo',cer:["Kita berhasil masuk! Tapi lampunya masih redup.", "Lampu butuh 100 energi. Panel A punya 35, Panel B punya 28."],c:'Berapa energi yang harus diisi Panel C?',h:'Jumlahkan 35 + 28, lalu kurangkan dari 100.',ok:'WUUUSHH! Semua lampu menyala!',
+buka:async()=>{$('obj').setAttribute('y',111);$('obj').setAttribute('height',89);await gerak($('obj'),[{opacity:0},{opacity:1}],400,{iterations:3})}},
+{n:'Taman Hidroponik',bg:'#14332a',j:'24',
+art:ruang('#1f5c47','#10b981',[0,1,2,3].map(r=>`<rect x="330" y="${82+r*52}" width="220" height="9" fill="#c4d4e8"/>`+[0,1,2,3,4].map(k=>teks('🍓',350+k*45,80+r*52,28)).join('')).join('')+`<rect x="185" y="245" width="100" height="40" fill="#8a5a2b"/><g id="obj"><ellipse cx="235" cy="225" rx="28" ry="24" fill="#f29b38"/><circle cx="235" cy="190" r="27" fill="#f29b38"/><path d="M213 180v-32l24 18M257 180v-32l-24 18" fill="#f29b38"/><ellipse cx="235" cy="197" rx="15" ry="11" fill="#fff"/><path d="M231 192h8l-4 5z" fill="#d9486a"/><path d="M250 196l20-3m-20 8l19 4M220 196l-20-3m20 8l-19 4" stroke="#5b3a1a" stroke-width="2"/><path d="M262 230q30-4 22-34" stroke="#f29b38" stroke-width="9" fill="none" stroke-linecap="round"/><rect x="215" y="212" width="40" height="30" rx="12" fill="#fff"/><circle cx="235" cy="188" r="33" fill="#bfe9ff" opacity=".3"/><circle cx="226" cy="186" r="4"/><circle cx="245" cy="186" r="4"/><path d="M228 199q7 7 14 0" stroke="#000" fill="none" stroke-width="2"/></g>`),
+who:'Kiko',cer:["Meow! Aku Kiko. Kebun stroberiku kekeringan.", "Ada 4 baris pot. Tiap baris perlu 6 liter air."],c:'Berapa liter air semuanya?',h:'Kalikan 4 baris dengan 6 liter.',ok:'Air mengalir segar! Kiko mendengkur senang.',
+buka:async()=>{$('latar').insertAdjacentHTML('beforeend',`<g class="f">${teks('💧 💧 💧 💧',440,60,30)}</g>`);await gerak($('obj'),[T(0),T(0,-40),T(0)],500,{iterations:3})}},
+{n:'Tangki Bahan Bakar',bg:'#2e1065',j:'20',
+art:ruang('#46228a','#a855f7',`<path d="M230 280V60h50M560 280V60h-50" stroke="#38bdf8" stroke-width="16" fill="none" opacity=".8"/><rect x="330" y="65" width="130" height="200" rx="40" fill="#1a1035" stroke="#d8b4fe" stroke-width="6"/><rect id="obj" x="338" y="255" width="114" height="0" rx="8" fill="#c084fc"/>${teks('40 L',395,95)}`),
+who:'Bibo',cer:["Aduh, stasiunnya bergoyang! Mesin penyeimbang kehabisan bahan bakar.", "Tangkinya muat 40 liter. Kita cukup isi setengahnya."],c:'Setengah dari 40 liter itu berapa?',h:'Setengah dari 40 itu berapa?',ok:'JARUM HIJAU! Mesin halus, stasiun tenang.',
+buka:async()=>{for(let k=1;k<=20;k++){$('obj').setAttribute('y',265-k*4.8);$('obj').setAttribute('height',k*4.8);await tidur(60)}}},
+{n:'Ruang Komando',bg:'#0f2a55',j:'39',
+art:ruang('#0f172a','#38bdf8',bintangLatar()+`<path d="M60 260q260-130 520 0z" fill="#3aa6ff"/><rect x="420" y="60" width="140" height="150" rx="10" fill="#1e3a5f" stroke="#dbe7f5" stroke-width="6"/><g id="obj"><circle cx="490" cy="125" r="32" fill="url(#kulit)"/><path d="M468 144q22 30 44 0q-10 8-22 2q-12 6-22-2z" fill="#d5dbe3"/><path d="M456 122q4-48 68 0q-30-22-68 0" fill="#d5dbe3"/><circle cx="479" cy="126" r="4"/><circle cx="501" cy="126" r="4"/><path d="M479 140q11 9 22 0" stroke="#000" fill="none" stroke-width="3"/><path d="M455 208q35-70 70 0z" fill="#f97316"/></g><ellipse cx="300" cy="265" rx="55" ry="20" fill="#dc2626"/>${teks('AKTIFKAN SINYAL',300,300,16)}`),
+who:'Kapten Raka',cer:["Halo, Kapten Cilik! Aku Raka. Pintuku terkunci.", "Petunjuknya: angka pertama 8 × 3. Angka kedua 30 − 15."],c:'Jumlahkan kedua angka itu. Berapa kodenya?',h:'Hitung 8 × 3, lalu 30 − 15, lalu jumlahkan.',ok:'Sinyal terkirim ke Bumi!',
+buka:()=>gerak($('obj'),[T(0),T(0,-18),T(0)],400,{iterations:4})}];
+function adegan(art){$('hero').getAnimations().forEach(a=>a.cancel());$('badan').getAnimations().forEach(a=>a.cancel());$('latar').innerHTML=art}
+async function jalan(a,b){$('hero').classList.add('walk');await gerak($('hero'),[T(a),T(b)],1700,{easing:'linear'});x=b;$('hero').classList.remove('walk')}
+function bicara(t){$('story').innerHTML=t;$('act').innerHTML='';$('fb').textContent=''}
+function tombol(t,f){const b=document.createElement('button');b.textContent=t;b.onclick=()=>{musik();f()};$('act').append(b)}
+function alarm(on){$('alarm').style.display=on?'':'none';$('alarm').classList.toggle('kedip',on)}
+function awal(){i=0;bintang=0;mood='tenang';adegan(kokpit);alarm(true);$('muka').textContent='o_O';$('top').textContent='';document.body.style.background='';gerak($('hero'),[T(230),T(230)],1);
+const P=['Malam yang tenang di Stasiun Garuda-01, dekat Bulan. Kamu sedang melihat Bumi dari jendela...','DUG! DUG! Batu-batu kecil dari luar angkasa menabrak stasiun. Lampu mati!','Bibo: "Beep boop! Kapten Cilik, Kapten Raka terkunci di Ruang Komando!"','Bibo: "Ayo lewati 5 ruangan dan selamatkan dia. Aku temani!"'];
+const prolog=k=>{if(k){alarm(true);mood='tegang';$('muka').textContent='>_<'}if(k==1){bunyi([180,120,90]);gerak($('badan'),[T(0),T(-9,0,-8),T(9,0,8),T(0)],220,{iterations:5})}bicara(P[k]);tombol(k<3?'Lanjut ▶':'Mulai Misi!',()=>k<3?prolog(k+1):(bicara(''),pos()))};
+alarm(false);$('muka').textContent='^_^';prolog(0)}
+async function pos(){const s=S[i];salah=0;adegan(s.art);alarm(i<2);mood=i<2?'tegang':'tenang';$('muka').textContent=i<2?'>_<':'^_^';document.body.style.background=s.bg;$('top').textContent=`Pos ${i+1}/5: ${s.n} | ⭐ ${bintang}`;bicara('Kapten melayang masuk...');
+await jalan(-60,160);for(const t of s.cer){bicara(`<small>${s.who}</small><br>${t}`);await new Promise(ok=>tombol('Lanjut ▶',ok))}
+mood='pikir';bicara(`<small>${s.who}</small><br>${s.cer[1]}<br><br><b>${s.c}</b>`);$('muka').textContent='o_O';
+const q=document.createElement('input');q.type='text';q.inputMode='numeric';q.setAttribute('aria-label','Jawaban');$('act').append(q);let beres=false;
+const cek=async()=>{if(beres)return;if(q.value.trim()!==s.j){salah++;$('muka').textContent='>_<';$('fb').textContent='Bibo: '+s.h;bunyi([200,150]);gerak($('badan'),[T(0),T(-8),T(8),T(0)],300);return}
+beres=true;bintang+=Math.max(1,3-salah);bunyi([523,659,784,1047]);mood='tenang';$('muka').textContent='^_^';bicara(s.ok);if(i>0)alarm(false);await s.buka();await tidur(900);
+if(i<4){await jalan(x,720);i++;pos()}else tamat()};
+q.onkeydown=e=>{if(e.key==='Enter')cek()};tombol('Jawab',cek)}
+function tamat(){mood='menang';alarm(false);$('top').textContent='Misi selesai 🎉';$('latar').insertAdjacentHTML('beforeend',`<g class="f">${teks('🎉 ✨ 🏅 ✨ 🎉',300,60,44)}</g>`);gerak($('badan'),[T(0),T(0,-45),T(0)],600,{iterations:5});
+bicara(`Kapten Raka: "Luar biasa, Kapten Cilik! Kamu resmi mendapat Lencana Penjelajah Angkasa Bintang 5!"<br>Skor: ${bintang}/15 ⭐`);tombol('Main Lagi',awal)}
+awal();
+</script></body></html>
